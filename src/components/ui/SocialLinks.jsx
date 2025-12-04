@@ -1,8 +1,8 @@
 function SocialLinks() {
   const social = [
-    { label: "GitHub", href: "https://github.com/your-username" },
+    { label: "GitHub", href: "https://github.com/Kenzhu-A" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/your-username" },
-    { label: "Email", href: "mailto:you@example.com" },
+    { label: "Email", href: "kenuagua@gmail.com" },
   ];
 
   return (

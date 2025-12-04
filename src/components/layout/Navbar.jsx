@@ -54,13 +54,13 @@ function Navbar({ sections, activeSection, theme, onThemeChange }) {
           </div>
           <ul
             tabIndex={0}
-            className="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52"
+            className="menu menu-sm dropdown-content mt-3 z-1 p-2 shadow bg-base-100 rounded-box w-52"
           >
             {navItems}
           </ul>
         </div>
         <a className="btn btn-ghost text-xl font-bold tracking-tight">
-          {"<YourName />"}
+          {"My Personal Portfolio"}
         </a>
       </div>
 
